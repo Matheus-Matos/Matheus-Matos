@@ -10,7 +10,7 @@ Os projetos abaixo são meus primeiros passos nessa transição. Cada um parte d
 
 ## Projetos
 
-Todos estão no repositório [portfolio-automacoes](https://github.com/likebr159/portfolio-automacoes), com **dados fictícios** (nenhuma informação real de pessoas ou empresas).
+Todos estão no repositório [portfolio-automacoes](https://github.com/Matheus-Matos/portfolio-automacoes), com **dados fictícios** (nenhuma informação real de pessoas ou empresas).
 
 - **Banco de horas:** rotina que cobra, todo dia útil, a correção de marcações de ponto incompletas.
 - **Acompanhamento semanal de pendências:** analisa a planilha da semana por colaborador, convênio e motivo, e envia retorno individual.
@@ -26,3 +26,4 @@ Todos estão no repositório [portfolio-automacoes](https://github.com/likebr159
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/matheus-matos-0a1979373)
+
